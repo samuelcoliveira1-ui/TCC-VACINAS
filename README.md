@@ -166,7 +166,7 @@ Após a execução dessa etapa, o bot iniciará a interação e exibirá as opç
 
 ### 3. Fluxo principal de uso
 
-#### 4.1 Menu inicial
+#### 3.1 Menu inicial
 
 Após enviada a primeira mensagem, o bot responderá com a mensagem:
 
@@ -183,7 +183,7 @@ e exibirá as seguintes opções:
 
 ---
 
-#### 4.2 Consulta por faixa etária/grupo
+#### 3.2 Consulta por faixa etária/grupo
 
 1. Clique em **`Calendário Vacinal 📅`**.
 2. Será exibido um menu no qual o usuário deverá escolher entre uma faixa etária ou `Gestante 🤰`.
@@ -237,7 +237,7 @@ Exemplo de resposta:
 
 ---
 
-#### 4.3 Consulta de cobertura vacinal
+#### 3.3 Consulta de cobertura vacinal
 
 1. Clique em **`Cobertura 📊`**.
 2. Escolha entre **Região 🌎**, **Estado 🗺️** ou **Cidade 🏙️**.
@@ -274,7 +274,7 @@ Exemplo de resposta:
 
 ---
 
-#### 4.4 Localizar UBS próxima
+#### 3.4 Localizar UBS próxima
 
 1. Clique em **`Localizar 📍`**.
 2. Envie sua localização pelo GPS (botão `📍 Enviar minha localização`) **ou** digite seu CEP (somente números).
@@ -300,7 +300,7 @@ Exemplo de resposta:
 
 ---
 
-### 5. Observações
+### 4. Observações
 
 * O bot precisa estar **em execução** para responder às mensagens.
 * Os dados de calendário e cobertura são atualizados automaticamente toda semana ao iniciar o bot.
@@ -324,8 +324,8 @@ Para executar o bot localmente é necessário:
 Abra um terminal e clone o repositório:
 
 ```bash
-git clone https://github.com/nexusdevapi/VacinaBrasil-Bot.git
-cd VacinaBrasil-Bot
+git clone https://github.com/samuelcoliveira1-ui/TCC-VACINAS.git
+cd
 ```
 
 Instale as dependências:

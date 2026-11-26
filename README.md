@@ -32,7 +32,7 @@ Desenvolver um assistente virtual para Telegram que utilize dados de portais pú
 * Consulta de vacinas recomendadas para gestantes;
 * Cobertura vacinal por região, estado ou cidade;
 * Localização das Unidades Básicas de Saúde (UBSs) mais próximas, via GPS ou CEP;
-* Respostas a perguntas em linguagem natural por meio de um Assistente IA integrado.
+* Respostas a perguntas por meio dos menus e da pesquisa local de vacinas.
 
 Não deve haver persistência dos dados através de bancos de dados.
 
@@ -64,9 +64,6 @@ Não deve haver persistência dos dados através de bancos de dados.
   </a>
   <a href="https://telegram.org/">
     <img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white"/>
-  </a>
-  <a href="https://ollama.com/">
-    <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white"/>
   </a>
   <a href="https://git-scm.com/">
     <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
@@ -155,7 +152,7 @@ A base de dados utilizada pelo bot é composta por arquivos JSON gerados a parti
 * **Acesso rápido à informação:** Em vez de navegar por páginas e documentos, o usuário pode consultar as vacinas diretamente no Telegram.
 * **Consulta de cobertura vacinal:** O usuário consegue consultar, através da navegação por botões ou por nome, as coberturas vacinais de regiões, estados e municípios do Brasil.
 * **Localização de postos de saúde:** O bot mostra as 3 UBSs mais próximas com base na localização GPS ou CEP informado.
-* **Linguagem natural:** O Assistente IA permite enviar perguntas em texto livre, sem necessidade de clicar em botões.
+* **Pesquisa local:** Vacinas podem ser encontradas por nome e resultados exibidos diretamente no bot.
 
 ---
 
@@ -187,7 +184,6 @@ e exibirá as seguintes opções:
 
 * `Calendário Vacinal 📅`
 * `Cobertura 📊`
-* `IA (experimental) 🤖`
 * `Localizar 📍`
 * `Procurar 🔎`
 * `Saiba Mais ℹ️`
@@ -285,17 +281,7 @@ Exemplo de resposta:
 
 ---
 
-#### 4.4 Assistente IA
-
-1. Clique em **`IA (experimental) 🤖`**.
-2. Digite sua pergunta em linguagem natural, por exemplo: *"cobertura vacinal sudeste"*.
-3. O bot interpretará a pergunta e retornará a resposta adequada.
-
-> **Requisito:** o Assistente IA utiliza o modelo **Qwen2.5** via **Ollama**, que deve estar instalado e em execução localmente (veja o Manual de Instalação).
-
----
-
-#### 4.5 Localizar UBS próxima
+#### 4.4 Localizar UBS próxima
 
 1. Clique em **`Localizar 📍`**.
 2. Envie sua localização pelo GPS (botão `📍 Enviar minha localização`) **ou** digite seu CEP (somente números).
@@ -325,7 +311,6 @@ Exemplo de resposta:
 
 * O bot precisa estar **em execução** para responder às mensagens.
 * Os dados de calendário e cobertura são atualizados automaticamente toda semana ao iniciar o bot.
-* O Assistente IA (`IA (experimental) 🤖`) requer o Ollama com o modelo Qwen2.5 instalado localmente.
 * O tempo de resposta pode levar alguns segundos enquanto o sistema processa os dados.
 
 ---
@@ -340,14 +325,14 @@ Para executar o bot localmente é necessário:
 * [Python](https://www.python.org/downloads/) 3.9 ou superior instalado;
 * [Git](https://git-scm.com/install/);
 * Token de um bot criado no **BotFather** (@BotFather no Telegram);
-* [Ollama](https://ollama.com/) instalado e em execução (necessário para o Assistente IA).
 
 ### 1.2 Instalação
 
 Abra um terminal e clone o repositório:
 
 ```bash
-git clone https://github.com/samuelcoliveira1-ui/TCC-VACINAS.git
+git clone https://github.com/nexusdevapi/VacinaBrasil-Bot.git
+cd VacinaBrasil-Bot
 ```
 
 Instale as dependências:
@@ -356,27 +341,7 @@ Instale as dependências:
 python -m pip install -r requirements.txt
 ```
 
-### 1.3 Configurando o Ollama (Assistente IA)
-
-Instale o [Ollama](https://ollama.com/) e baixe o modelo Qwen2.5:
-
-```bash
-ollama pull qwen2.5
-```
-
-Mantenha o Ollama em execução em segundo plano antes de iniciar o bot.
-
-### 1.4 Inserindo um Token
-
-Abra o arquivo `src/bot.py` e substitua o valor da variável `TOKEN` pelo token gerado pelo BotFather:
-
-```python
-TOKEN = "SEU_TOKEN_AQUI"
-```
-
-`(Exemplo de Token: "8391826405:AAQxZr7KpLmN8sVtY2HdFJcW9uB3EgR5iKQ")`
-
-### 1.5 Executando o Bot
+### 1.3 Executando o Bot
 
 Dentro do diretório clonado, execute:
 

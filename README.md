@@ -131,7 +131,7 @@ VacinaBrasil-Bot/
 
 ### 1. Apresentação
 
-O bot de vacinação (`@assistente-vacinas_bot`) é um assistente no Telegram que permite consultar rapidamente quais vacinas são recomendadas de acordo com a **faixa etária**, ver a **cobertura vacinal** por região, estado ou cidade, e localizar as **UBSs mais próximas** da sua localização.
+O bot de vacinação (`@vac-bot`) é um assistente no Telegram que permite consultar rapidamente quais vacinas são recomendadas de acordo com a **faixa etária**, ver a **cobertura vacinal** por região, estado ou cidade, e localizar as **UBSs mais próximas** da sua localização.
 
 A base de dados utilizada pelo bot é composta por arquivos JSON gerados a partir de calendários de vacinação disponibilizados como arquivos PDF pelo Ministério da Saúde em `https://www.gov.br/saude/pt-br/vacinacao/calendario`, além de dados de cobertura vacinal e do cadastro de UBSs do DATASUS.
 
@@ -158,20 +158,13 @@ A base de dados utilizada pelo bot é composta por arquivos JSON gerados a parti
 
 ### 3. Iniciando o Bot
 
-1. Abra o **Telegram**
-2. Procure pelo bot `@vacinabrasil_bot` ou leia o QR Code abaixo:
-
-<p align="center">
-  <img src="assets/img/qrcode_vacinabrasil_bot.png" alt="QRCode" width="260" />
-</p>
-
-3. Abra a conversa e digite `/start` ou envie uma mensagem qualquer
+1. Abra o **Telegram** Abra a conversa e digite `/start` ou envie uma mensagem qualquer
 
 Após a execução dessa etapa, o bot iniciará a interação e exibirá as opções disponíveis.
 
 ---
 
-### 4. Fluxo principal de uso
+### 3. Fluxo principal de uso
 
 #### 4.1 Menu inicial
 
